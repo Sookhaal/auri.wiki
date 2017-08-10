@@ -1,4 +1,4 @@
-1. [Bare minimum](#bare)
+1. [Bare minimum](#bare-minimum)
 
 ## Bare Minimum
 
